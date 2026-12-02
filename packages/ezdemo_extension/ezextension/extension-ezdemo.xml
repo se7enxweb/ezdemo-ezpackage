@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension name="ezdemo">
-  <file name="LICENSE" md5sum="eee5f9135e5b658adce09e7e046c881f"/>
+  <file name="LICENSE" md5sum="31edaf5306fca44abdee480a52578f64"/>
   <file name="README" md5sum="d41d8cd98f00b204e9800998ecf8427e"/>
   <file name="autoloads" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="ezarchive.php" path="/autoloads" md5sum="a9db0a124dd32653bacb9a0e32895947"/>
-  <file name="ezkeywordlist.php" path="/autoloads" md5sum="bf07516b9ce350b30fc39a1246618819"/>
-  <file name="ezpagedata.php" path="/autoloads" md5sum="5c8490411ef921942c3979a5b50d5591"/>
-  <file name="eztagcloud.php" path="/autoloads" md5sum="e6ae0f73f6bf1daea70d5284947e6d30"/>
-  <file name="eztemplateautoload.php" path="/autoloads" md5sum="aab5dfaa5598f862629636cf4f4ab45d"/>
-  <file name="composer.json" md5sum="e03b9eee06f3c08b1e9257efc34895aa"/>
+  <file name="ezarchive.php" path="/autoloads" md5sum="7cd13a0cf60488d820bb88284122ff10"/>
+  <file name="ezkeywordlist.php" path="/autoloads" md5sum="bd2fadee5531f5a1a030d7ca892fee54"/>
+  <file name="ezpagedata.php" path="/autoloads" md5sum="6d9bb7059f3d59073b630dfde12f7cc9"/>
+  <file name="eztagcloud.php" path="/autoloads" md5sum="ba2825ff9339e9c625c6d60817c8879a"/>
+  <file name="eztemplateautoload.php" path="/autoloads" md5sum="c54940222c524206e99876f00ede2572"/>
+  <file name="composer.json" md5sum="a83d66ce3a8880d096d51c1770a6082b"/>
   <file name="design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="admin" path="/design" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="override" path="/design/admin" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
@@ -454,8 +454,8 @@
   <file name="CHANGELOG-6.0.20-to-6.0.21" path="/doc/changelogs/6.0" md5sum="6909d801ef4ddce920f0c36b3ec94bc9"/>
   <file name="CHANGELOG-6.0.21-to-6.0.22" path="/doc/changelogs/6.0" md5sum="aa97860beef06e6d2422086244bc3473"/>
   <file name="CHANGELOG-6.0.22-to-6.0.23" path="/doc/changelogs/6.0" md5sum="18e0e3828e4afe28496674e2a9a3c1f4"/>
-  <file name="extension.xml" md5sum="bccfb8ef78b9ae87bfc87ae6e6bae550"/>
-  <file name="ezinfo.php" md5sum="43afacf4576f8405e05eaab4a372bb31"/>
+  <file name="extension.xml" md5sum="9832221b9dd0cab4083f8b1b4d269df9"/>
+  <file name="ezinfo.php" md5sum="14d32412939e0025c87a83d194e6df5b"/>
   <file name="packages" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="5.0" path="/packages" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="call_to_action-1.0-1.ezpkg" path="/packages/5.0" md5sum="cb56671d0446152c9de15f1fd84663fb"/>

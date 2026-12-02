@@ -15,7 +15,7 @@ class ezdemoInfo
     {
         return array(
             'Name' => 'Exponential Demo Design LS',
-            'Version' => "6.0.23",
+            'Version' => "6.0.24",
             'Copyright' => 'Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved. Copyright (C) 1999-2014 eZ Systems AS. All rights reserved.',
             'License' => 'GNU General Public License v2.0 (or any later version)',
             'Info_url' => 'https://github.com/se7enxweb/ezdemo',
