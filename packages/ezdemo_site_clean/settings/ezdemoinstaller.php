@@ -100,7 +100,15 @@ class ezdemoInstaller extends eZSiteInstaller
             'xrowmetadata',
             'ezflow', 
             'ezwebin', 
-            'ezmultiupload' 
+            'ezmultiupload',
+            // The default-install set (2026-12-01): the Tiptap online editor, the App Store (its tab after Setup), tron (the
+            // MCP server layer) and Exponential Code with its browser libraries (read-only in demo mode). The three editor
+            // extensions need PHP 8.0 and are installed only there.
+            'exp_oe_tiptap',
+            'exp_app_store',
+            'tron',
+            'exponential_editor_assets',
+            'exp_code'
         ) );
         $this->addSetting( 'version', $this->solutionVersion() );
         $this->addSetting( 'locales', eZSiteInstaller::getParam( $parameters, 'all_language_codes', array() ) );
@@ -1247,11 +1255,15 @@ class ezdemoInstaller extends eZSiteInstaller
         $this->insertDBFile( 'ezflow_extension', 'ezflow' );
         // Composer installs ezstarrating and ezgmaplocation (no package carries them any more): their tables
         // come from the extension's share/db_schema.dba, created where missing on any database engine.
-        foreach ( array( 'ezstarrating', 'ezgmaplocation' ) as $extensionWithTables )
+        foreach ( array( 'ezstarrating', 'ezgmaplocation', 'exp_code' ) as $extensionWithTables )
         {
             if ( class_exists( 'expInstallDefaultExtensions' ) )
                 eZDebug::writeNotice( expInstallDefaultExtensions::ensureExtensionTables( $extensionWithTables, eZExtension::baseDirectory() ), __METHOD__ );
         }
+        // tron ships no share/db_schema.dba: its tables come from extension/tron/sql/<engine>/schema.sql
+        $tronSql = eZExtension::baseDirectory() . '/tron/sql/' . str_replace( array( 'mysqli', 'pgsql' ), array( 'mysql', 'postgresql' ), strtolower( eZDB::instance()->databaseName() ) );
+        if ( is_file( $tronSql . '/schema.sql' ) && !in_array( 'tron_token', eZDB::instance()->relationList(), true ) && !eZDB::instance()->insertFile( $tronSql, 'schema.sql', false ) )
+            eZDebug::writeError( 'tron: its tables could not be created from ' . $tronSql . '/schema.sql', __METHOD__ );
     }
 
     function insertDBFile( $packageName, $extensionName, $loadSchema = true, $loadContent = false )
