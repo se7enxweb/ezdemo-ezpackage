@@ -11,7 +11,7 @@
             <paragraph xmlns:tmp="http://ez.no/namespaces/ezpublish3/temporary/">
               <embed size="original" view="embed" align="center" object_remote_id="ezdemo-img-blog-release"/>
             </paragraph>
-            <paragraph>Today we are releasing Exponential 6.0.15, the most complete release of the 6.0 line so far. It runs on PHP 8.1 to 8.5, ships front-end editing with expwt, modern designs with dark mode and a strict Content Security Policy, and installs a working site in under a minute.</paragraph>
+            <paragraph>Today we are releasing Exponential 6.0.15, the most complete release of the 6.0 line so far. It runs on PHP 8.1 to 8.6, ships front-end editing with expwt, modern designs with dark mode and a strict Content Security Policy, and installs a working site in under a minute.</paragraph>
             <section>
               <section>
                 <header>Highlights</header>
@@ -49,7 +49,7 @@
           <MetaData>
             <title>Exponential 6.0.15 is here</title>
             <keywords>release, 6.0.15</keywords>
-            <description>Today we are releasing Exponential 6.0.15, the most complete release of the 6.0 line so far. It runs on PHP 8.1 to 8.5, ships front-end editing with expwt, modern designs with dark mode and a strict Content Security Policy, and installs a working site in under a minute.</description>
+            <description>Today we are releasing Exponential 6.0.15, the most complete release of the 6.0 line so far. It runs on PHP 8.1 to 8.6, ships front-end editing with expwt, modern designs with dark mode and a strict Content Security Policy, and installs a working site in under a minute.</description>
             <canonical_url/>
             <priority>0.5</priority>
             <change>weekly</change>

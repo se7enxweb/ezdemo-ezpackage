@@ -16,7 +16,7 @@
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="228" ezremote:identifier="description" name="Description" type="ezxmltext">
           <section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/">
-            <paragraph>Exponential 6.0.15 brings a quarter century of content management experience to PHP 8.5: structured content, editing where you read, layouts built from blocks, multisite and multilingual publishing, an application server for speed and sign-in that keeps accounts safe.</paragraph>
+            <paragraph>Exponential 6.0.15 brings a quarter century of content management experience to PHP 8.6: structured content, editing where you read, layouts built from blocks, multisite and multilingual publishing, an application server for speed and sign-in that keeps accounts safe.</paragraph>
           </section>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="229" ezremote:identifier="show_children" name="Display sub items" type="ezboolean">
